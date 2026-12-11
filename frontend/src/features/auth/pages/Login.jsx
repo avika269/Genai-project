@@ -2,13 +2,19 @@ import react from "react"
 import "../form.auth.scss"
 
 const Login=()=>{
+
+  const handleSubmit=(e)=>{
+    e.preventDefault()
+  }
   return(
    <main>
     <div className="form-container">
       <h1>Login</h1>
 
-      <form>
-        <div className="input=group">
+      
+
+      <form  onSubmit={handleSubmit}>
+        <div className="input-group">
           <label htmlFor="email">Email</label>
           <input type="email" id="email" name='email'
 placeholder='Enter email address'/>   
@@ -17,7 +23,7 @@ placeholder='Enter email address'/>
       <label htmlFor="password">Password</label>
       <input type="password" id="password" name="password" placeholder="Enter Password"/>
      </div>
-     <button className='button primary'></button>
+     <button className='primary-button'>Login</button>
       </form>
     </div>
    </main>
