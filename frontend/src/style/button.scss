@@ -4,11 +4,17 @@
   padding-inline:1.5rem;
   padding-block:0.75rem;
   border-radius:1rem;
+  cursor:pointer;
+
+  transition:all 0.3s ease-in-out;
 
   &.primary-button{
     background-color:#e1034d;
-    color:white;
+    color:rgb(228, 221, 221);
 
 
+  }
+  &:active{
+    transform:scale(1.1);
   }
 }

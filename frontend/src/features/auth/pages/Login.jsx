@@ -1,4 +1,4 @@
-import react from "react"
+
 import "../form.auth.scss"
 
 const Login=()=>{
@@ -17,13 +17,13 @@ const Login=()=>{
         <div className="input-group">
           <label htmlFor="email">Email</label>
           <input type="email" id="email" name='email'
-placeholder='Enter email address'/>   
+placeholder='Enter email address' required/>   
      </div>
      <div className="input-group">
       <label htmlFor="password">Password</label>
       <input type="password" id="password" name="password" placeholder="Enter Password"/>
      </div>
-     <button className='primary-button'>Login</button>
+     <button type="submit" className="button primary-button">Login</button>
       </form>
     </div>
    </main>
