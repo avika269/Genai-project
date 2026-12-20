@@ -16,5 +16,8 @@
     "@vitejs/devtools-rolldown": "^0.8.3",
     "@vitejs/devtools-vite": "^0.8.3",
     "oxlint": "^1.94.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6"
   }
 }
