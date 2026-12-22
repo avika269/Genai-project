@@ -16,7 +16,11 @@ const router = createBrowserRouter([
     element: <Register />
   },{
     path:"/",
-    element:<Protected><h1>Home Page</h1></Protected>
+    element:<Protected><Home/></Protected>
+  },
+  {
+    path:"/interview/:interviewId",
+    element:<Protected>Home</Protected>
   }
 ]);
 
